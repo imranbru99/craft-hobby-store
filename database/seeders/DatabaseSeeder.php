@@ -249,5 +249,7 @@ Staff: class and counter updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
